@@ -1,0 +1,69 @@
+{
+  "labels": [
+    [
+      "stable",
+      "burn candidate",
+      "burn candidate",
+      "stable",
+      "exposed ground"
+    ],
+    [
+      "stable",
+      "burn candidate",
+      "stable",
+      "stable",
+      "exposed ground"
+    ],
+    [
+      "recovery",
+      "stable",
+      "unknown",
+      "burn candidate",
+      "stable"
+    ]
+  ],
+  "patches": [
+    {
+      "flag": "burn candidate",
+      "cells": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "area_ha": 0.27
+    },
+    {
+      "flag": "exposed ground",
+      "cells": [
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          4
+        ]
+      ],
+      "area_ha": 0.18
+    },
+    {
+      "flag": "burn candidate",
+      "cells": [
+        [
+          2,
+          3
+        ]
+      ],
+      "area_ha": 0.09
+    }
+  ]
+}
